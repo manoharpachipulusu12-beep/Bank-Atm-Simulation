@@ -1,0 +1,7 @@
+*.exe
+*.o
+a.out
+app.wasm
+__pycache__/
+.vercel/
+.vscode/
